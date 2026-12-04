@@ -148,7 +148,7 @@ def main():
     os.makedirs("logs", exist_ok=True)
 
     seed = get_seed()
-    n = calibrate(seed)
+    n = 35091831
 
     print("N:", n, flush=True)
 
