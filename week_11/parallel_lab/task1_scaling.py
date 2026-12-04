@@ -1,7 +1,7 @@
 
 import csv
-from harness import run_benchmark
-from task1_falsesharing import test_stride
+from week_11.parallel_lab.harness import run_benchmark
+from week_11.parallel_lab.task1_falsesharing import test_stride
 
 M = 24_000_000
 process_counts = [1, 2, 4, 8]

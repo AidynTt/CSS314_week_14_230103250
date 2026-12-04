@@ -1,4 +1,4 @@
-from harness import emit_verify_tag
+from week_11.parallel_lab.harness import emit_verify_tag
 import multiprocessing as mp
 import time
 

@@ -3,7 +3,7 @@ from multiprocessing import shared_memory
 import ctypes
 import csv
 
-from harness import run_benchmark
+from week_11.parallel_lab.harness import run_benchmark
 
 
 def fs_worker(shm_name, slot_idx, iters):
